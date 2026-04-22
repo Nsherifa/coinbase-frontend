@@ -23,6 +23,9 @@ const SignUp = () => {
   return (
     <div style={{ maxWidth: "400px", margin: "100px auto", padding: "20px" }}>
       <h2>Create Account</h2>
+<p style={{ color: "#155724", backgroundColor: "#d4edda", padding: "8px", borderRadius: "5px", fontSize: "13px" }}>
+  Demo app – do not use your real password
+</p>
       {error && <p style={{ color: "red" }}>{error}</p>}
       <form onSubmit={handleSubmit}>
         <div style={{ marginBottom: "15px" }}>
